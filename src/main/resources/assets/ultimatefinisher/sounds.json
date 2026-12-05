@@ -1,0 +1,7 @@
+{
+  "ability_activate": { "subtitle": "subtitles.ultimatefinisher.activate", "sounds": [{ "name": "minecraft:block.beacon.activate", "type": "event", "pitch": 0.5 }] },
+  "teleport":         { "subtitle": "subtitles.ultimatefinisher.teleport", "sounds": [{ "name": "minecraft:entity.enderman.teleport", "type": "event", "pitch": 0.6 }] },
+  "finisher_impact":  { "subtitle": "subtitles.ultimatefinisher.impact", "sounds": [{ "name": "minecraft:entity.warden.sonic_boom", "type": "event" }] },
+  "energy_burst":     { "subtitle": "subtitles.ultimatefinisher.burst", "sounds": [{ "name": "minecraft:entity.lightning_bolt.impact", "type": "event", "pitch": 0.7 }] },
+  "cinematic_knockback": { "subtitle": "subtitles.ultimatefinisher.knockback", "sounds": [{ "name": "minecraft:entity.generic.explode", "type": "event", "pitch": 0.5 }] }
+}

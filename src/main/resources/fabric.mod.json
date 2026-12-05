@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimatefinisher",
+  "version": "${version}",
+  "name": "Ultimate Finisher",
+  "description": "A permanent, unlimited dark-supernatural finishing ability: teleport, strike, cinematic knockback.",
+  "authors": ["pixy"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixy.ultimatefinisher.UltimateFinisher"],
+    "client": ["com.pixy.ultimatefinisher.client.UltimateFinisherClient"]
+  },
+  "mixins": [{ "config": "ultimatefinisher.client.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
