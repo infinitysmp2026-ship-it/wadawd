@@ -65,8 +65,6 @@ public final class TargetLockManager {
         if (a.distanceTo(t) > cfg.targetRange + 2.0) return "Target out of range.";
         if (!hasLineOfSight(a, t)) return "No line of sight.";
         if (cfg.teamProtection && a.isAlliedTo(t)) return "Team protection: can't target a teammate.";
-        var server = a.level().getServer();
-        if (cfg.respectPvpSetting && server != null && !server.isPvpAllowed()) return "PvP is disabled.";
         return null;
     }
 }
